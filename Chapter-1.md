@@ -1,4 +1,4 @@
 # Topics
-* [[Readings (notes 4 dummies)]]
+* [[Readings]]
 * [[Labs]]
 * [[Daily Journals]]
