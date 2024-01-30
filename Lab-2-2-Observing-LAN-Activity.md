@@ -1,3 +1,4 @@
 # **Downloadable File**
-
+[Lab 2-2 Observing LAN Activity.docx](https://github.com/Jsheepy101/NET-150-journal/files/14101980/Lab.2-2.Observing.LAN.Activity.docx)
 # **Lab Journal Entry**
+In this lab we studied the MAC addresses of computers and watched how they computers communicate to each other using packets. We observed LAN activity using Wireshark, allowing us to see the exchanges made between our computers and other devices. A useful command learned today was the Ipconfig /all command, which displays all IP addresses your computer can see. It also displays information about the connected devices, such as default gateways and subnet masks.
