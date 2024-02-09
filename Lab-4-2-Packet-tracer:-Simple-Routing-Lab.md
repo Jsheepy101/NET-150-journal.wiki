@@ -1,5 +1,5 @@
 # **Downloadable File**
-
+[4-2 Packet Tracer Lab.docx](https://github.com/Jsheepy101/NET-150-journal/files/14224676/4-2.Packet.Tracer.Lab.docx)
 # **Document Text**
 TEXT UNAVAILABLE
 
