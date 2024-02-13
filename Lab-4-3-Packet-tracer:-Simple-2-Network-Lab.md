@@ -1,5 +1,5 @@
 # **Downloadable File**
-
+[Lab 4-3 Simple 2-Network PT Lab.docx](https://github.com/Jsheepy101/NET-150-journal/files/14270313/Lab.4-3.Simple.2-Network.PT.Lab.docx)
 # **Document Text**
 TEXT UNAVAILABLE
 
