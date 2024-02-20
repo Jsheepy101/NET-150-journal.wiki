@@ -9,14 +9,9 @@ There were no lab during this time. The only lab we had was the tech journal cre
 
 **Notes**
 In these labs we learned the basics of packet tracer and how to use Wireshark. We learned a few commands involving IP, and how we can capture the LAN activity using Wireshark tools. 
-Commands learned:
+**Commands learned:**
 IP CONFIG
-PING (IP ADDRESS)[Lab 3-1 ARP Observation](https://github.com/Jsheepy101/NET-150-journal/wiki/Lab-3-1-ARP-Observation)
-
-**Notes**
-In this lab we used Wireshark more to inspect how traffic works through ARP. We looked at where packets move and how they get the information from other computers
-Commands learned:
-ARP -D
+PING (IP ADDRESS)
 
 # **Week 3 entries**
 [Lab 3-1 ARP Observation](https://github.com/Jsheepy101/NET-150-journal/wiki/Lab-3-1-ARP-Observation)
