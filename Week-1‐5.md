@@ -1,3 +1,8 @@
+# **Disclaimer**
+This lab journal check in only contains the labs and works that were required to be put into the GitHub and only contains labs and journal entries from weeks 1-5 in Canvas. Week 6 labs were posted at the time of this journal check in, but since it is **after** and not before, I am not including them. Week 6 labs can be found in the Labs section of the wiki until (or if) they are included in the next check in.
+
+
+
 # **Week 1 entries**
 
 **Notes**
