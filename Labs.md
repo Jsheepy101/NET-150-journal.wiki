@@ -4,4 +4,5 @@
 * [[Lab 4-1 Packet tracer: ARP In Packet Tracer]]
 * [[Lab 4-2 Packet tracer: Simple Routing Lab]]
 * [[Lab 4-3 Packet tracer: Simple 2-Network Lab]]
-* [[Lab 5-1 Packet tracer: Routing Lab]] **new**
+* [[Lab 5-1 Packet tracer: Routing Lab]] 
+* [[Lab 6-2 Packet tracer: Classful Subnetting]] **UNFINISHED**
